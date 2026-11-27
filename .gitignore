@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+coverage/
+certamen3.pdf
+
+*.tsbuildinfo
+AGENTS.md
